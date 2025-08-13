@@ -1,4 +1,4 @@
-[![Watch the video](https://cdn.loom.com/sessions/thumbnails/19fe272fb50f4bd988741d55381666b8-with-play.gif)](https://www.loom.com/share/19fe272fb50f4bd988741d55381666b8)
+Demo video is attached in the files
 
 🛫 Flight Tracker Lab Setup
 
